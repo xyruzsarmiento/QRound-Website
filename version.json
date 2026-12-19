@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
+  "versionCode": 6,
+  "versionName": "1.5.0",
   "apkUrl": "https://qround-website.vercel.app/assets/QRound.apk",
   "updateUrl": "https://qround-website.vercel.app",
   "releaseNotes": "- Improved UI/UX\n- Updated Logo Design\n- Bug fixes",
