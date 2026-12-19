@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
+  "versionCode": 4,
+  "versionName": "1.3.0",
   "apkUrl": "https://qround-website.vercel.app/assets/QRound.apk",
   "updateUrl": "https://qround-website.vercel.app",
-  "releaseNotes": "- Over the air update\n- Updated Logo Design\n- Bug fixes",
+  "releaseNotes": "- Improved UI/UX\n- Updated Logo Design\n- Bug fixes",
   "isMandatory": false,
   "fileSize": 15728640
 }
