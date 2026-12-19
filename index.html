@@ -1,0 +1,228 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>QRound — QR wallet for Android</title>
+    <meta
+      name="description"
+      content="Scan QR codes or import screenshots, then find your saved codes by name, person or content in QRound for Android."
+    />
+    <link rel="icon" href="assets/mark.svg" />
+    <link
+      rel="preload"
+      as="font"
+      href="assets/dm-sans/dm-sans-latin-wght-normal.woff2"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top">
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="down" viewBox="0 0 24 24">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4" />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M12 4v16m-6-6 6 6 6-6" />
+      </symbol>
+      <symbol id="search" viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="7" />
+        <path d="m15 15 6 6" />
+      </symbol>
+      <symbol id="photo" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="4" />
+        <circle cx="9" cy="9" r="2" />
+        <path d="m4 19 5-5 3 3 5-6 4 5" />
+      </symbol>
+
+
+
+
+
+      
+      <symbol id="scan" viewBox="0 0 24 24">
+        <path
+          d="M3 8V5q0-2 2-2h3m8 0h3q2 0 2 2v3M3 16v3q0 2 2 2h3m8 0h3q2 0 2-2v-3M2 12h20M8 8h8M8 16h8"
+        />
+      </symbol>
+    </svg>
+    <div class="sky">
+      <header class="wrap">
+        <a class="brand" href="#top"><i></i>QRound</a>
+        <nav>
+          <a href="#features">Features</a><a href="#wallet">Try the wallet</a
+          ><a href="#faq">FAQ</a>
+        </nav>
+        <a class="cta small" href="https://github.com/xyruzsarmiento/QRound-Website/releases/download/android/QRound.apk" download="QRound.apk"
+          ><svg><use href="#down" /></svg>Get the app</a
+        >
+      </header>
+      <main>
+        <section class="intro">
+          <h1>Your QR codes, <em>all in one place.</em></h1>
+          <p>
+            Scan a code or import a screenshot. Keep every QR in one searchable
+            wallet on your Android phone.
+          </p>
+          <div class="actions">
+            <div class="download-action">
+              <a class="cta" href="https://github.com/xyruzsarmiento/QRound-Website/releases/download/android/QRound.apk" download="QRound.apk">
+                <svg><use href="#down" /></svg>Download for Android
+              </a>
+              <span id="download-count" aria-live="polite">APK · 45.6 MB</span>
+            </div>
+            <a class="secondary" href="#wallet"
+              >Explore the wallet <svg><use href="#arrow" /></svg
+            ></a>
+          </div>
+          <div class="showcase">
+            <div class="ticket flight" aria-hidden="true">
+              <b
+                ><svg viewBox="0 0 24 24">
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M10 9V4Q12-2 14 4V9L23 15V17L14 14V19L17 21V23L12 22L7 23V21L10 19V14L1 17V15Z"
+                  /></svg
+                >Boarding pass</b
+              >
+              <strong>SFO <span>·········</span> JFK</strong>
+              <img src="assets/flight.svg" alt="" />
+              <small>GATE 12 • SEAT 8A</small>
+            </div>
+            <div class="ticket music" aria-hidden="true">
+              <b
+                ><svg viewBox="0 0 24 24">
+                  <path d="M9 18V5l12-3v14M9 9l12-3" />
+                  <ellipse cx="6" cy="18" rx="3" ry="2.5" />
+                  <ellipse cx="18" cy="16" rx="3" ry="2.5" /></svg
+                >Concert ticket</b
+              >
+              <strong>Moonlight Live</strong
+              ><img src="assets/concert.svg" alt="" /><small
+                >FLOOR A • ROW 06</small
+              >
+            </div>
+            <div class="device">
+              <img
+                src="assets/QRound%20UI.jpg"
+                alt="QRound on Android with an empty QR wallet, search, My QRs and Others filters, image upload and camera scan options."
+              />
+            </div>
+          </div>
+        </section>
+        <section id="features" class="wrap">
+          <article>
+            <svg><use href="#scan" /></svg>
+            <h3>Scan with your camera</h3>
+            <p>
+              Point your phone at a printed QR code to add it to your wallet.
+            </p>
+          </article>
+          <article>
+            <svg><use href="#photo" /></svg>
+            <h3>Import a screenshot</h3>
+            <p>
+              Choose an image from your gallery. QRound extracts the QR code for
+              you.
+            </p>
+          </article>
+          <article>
+            <svg><use href="#search" /></svg>
+            <h3>Find a saved code</h3>
+            <p>
+              Search by name, person or QR content, even if you forget where you
+              saved it.
+            </p>
+          </article>
+        </section>
+        <section id="wallet">
+          <div class="wrap split">
+            <div>
+              <h2>Which code <br />do you need?</h2>
+              <p>
+                Keep your passes separate from the ones friends send you. Try
+                searching this sample wallet for “Maya”, or choose My QRs to see
+                just yours.
+              </p>
+            </div>
+            <div class="sample">
+              <div class="sample-head">
+                <a class="brand" href="#top"><i></i>QRound</a>Sample wallet
+              </div>
+              <label
+                ><svg><use href="#search" /></svg
+                ><input
+                  type="search"
+                  aria-label="Search sample wallet"
+                  placeholder="Search name, person, or QR content"
+              /></label>
+              <div
+                class="filters"
+                role="group"
+                aria-label="Filter example codes"
+              >
+                <button>All</button><button>My QRs</button
+                ><button>Others</button>
+              </div>
+              <div id="results" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+        <section class="wrap split" id="faq">
+          <h2>Common <br />questions</h2>
+          <div>
+            <details>
+              <summary>How do I install QRound?</summary>
+              <p>
+                On your Android phone, select Download for Android. Open
+                QRound.apk from Downloads and follow Android’s installation
+                prompts. The file is 45.6 MB.
+              </p>
+            </details>
+            <details>
+              <summary>Can I add a QR code that’s already on my phone?</summary>
+              <p>
+                Yes. Tap Upload QR in QRound and select a screenshot or image
+                that shows the entire code.
+              </p>
+            </details>
+            <details>
+              <summary>
+                What’s the difference between My QRs and Others?
+              </summary>
+              <p>
+                My QRs shows your own codes. Others shows codes saved for
+                someone else. Choose All to see both together.
+              </p>
+            </details>
+            <details>
+              <summary>Is there an iPhone version?</summary>
+              <p>
+                The download on this page is an Android APK. It won’t install on
+                an iPhone.
+              </p>
+            </details>
+          </div>
+        </section>
+        <section class="end">
+          <i></i>
+          <h2>Start your QR wallet.</h2>
+          <a class="cta" href="https://github.com/xyruzsarmiento/QRound-Website/releases/download/android/QRound.apk" download="QRound.apk"
+            ><svg><use href="#down" /></svg>Download for Android</a
+          >
+          <p>Android APK · 45.6 MB</p>
+        </section>
+      </main>
+      <footer class="wrap">
+        <a class="brand" href="#top"><i></i>QRound</a>© 2026 QRound<a
+          href="#top"
+          >Back to top ↑</a
+        >
+      </footer>
+    </div>
+    <script src="wallet.js"></script>
+    <script src="downloads.js"></script>
+  </body>
+</html>
