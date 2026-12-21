@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9.0",
+  "versionCode": 11,
+  "versionName": "1.10.0",
   "apkUrl": "https://github.com/xyruzsarmiento/QRound-Website/releases/download/android/QRound.apk",
   "updateUrl": "https://qround-website.vercel.app",
-  "releaseNotes": "- Improved UI/UX\n- Updated Logo Design\n- Bug fixes",
-  "isMandatory": true,
+  "releaseNotes": "- Improved UI/UX\n- Updated Logo Splash UI\n- Bug fixes",
+  "isMandatory": false,
   "fileSize": 15728640
 }
